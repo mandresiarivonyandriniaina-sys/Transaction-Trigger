@@ -8,19 +8,6 @@
                 </a>
             </div>
         </div>
-        <div class="comptes-grid">
-            <?php foreach($comptes as $compte): ?>
-            <div class="carte-compte">
-                <div class="icone-compte">
-                    <i class="fas fa-user-circle"></i>
-                </div>
-                <h3><?php echo htmlspecialchars($compte['titulaire']); ?></h3>
-                <p class="solde"><?php echo number_format($compte['solde'], 2, ',', ' '); ?> Ar</p>
-                <p class="id-compte">ID: <?php echo $compte['id']; ?></p>
-                <small>Créé le: <?php echo date('d/m/Y', strtotime($compte['date_creation'])); ?></small>
-            </div>
-            <?php endforeach; ?>
-        </div>
     </div>
     
     <div class="section">
